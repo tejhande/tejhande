@@ -28,13 +28,13 @@
 
 ### 🤝 I'm looking for help with - [Landing Page](https://marsstrong.vercel.app/)
 
-### 👨‍💻 All of my projects are available at - [Portfolio Website](https://tejashande.vercel.app/)
+### 👨‍💻 All of my projects are available at - [Portfolio Website](https://tejashande.xyz/)
 
 ### 💬 Ask me about - **HTML, CSS, JavaScript, and Python**
 
 ### 📫 How to reach me - **tejasamolhande@gmail.com**
 
-### 📄 Know about my experiences - [Resume](https://tejashande.vercel.app/assets/TejasHande_Fresher_Java.pdf)
+### 📄 Know about my experiences - [Resume](https://tejashande.xyz/assets/TejasHande_2yr_MERN.pdf)
 
 ### Connect with me
 <p align="left">
