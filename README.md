@@ -1,125 +1,134 @@
-<img align="center" src="e64d49ee-331f-4729-94a8-1a3cc660f646.webp" alt="Coder GIF" height="300" width="100%">
-<img align="right" src="https://cdn.dribbble.com/users/2131993/screenshots/4948736/thoughtworks-gif_dribbble.gif" alt="Coder GIF" width="420" height="350">
+<div align="center">
+  <img src="e64d49ee-331f-4729-94a8-1a3cc660f646.webp" alt="Header Banner" width="100%" height="280" />
 
-<h1 align="center">Hi 👋, I'm Tejas</h1>
-<h3 align="center">A passionate Web developer from India</h3>
+  <br /><br />
 
-<p align="center">
-  <a href="https://twitter.com/tejashande25" target="_blank">
-    <img src="https://img.shields.io/twitter/follow/tejashande25?logo=twitter&style=for-the-badge" alt="Twitter">
+  <h1>Hi, I'm Tejas Amol Hande 👋</h1>
+
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=Full-Stack+Web+Developer+(MERN+%26+Python);SaaS+%26+Product+Builder;Building+CBG+%E2%80%94+QuantumJet" alt="Typing SVG" />
   </a>
-  <a href="https://razorpay.me/@windspeed">
-    <img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee">
-  </a>
+
+  <p>
+    <a href="https://tejashande.xyz/" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    </a>
+    <a href="https://tejashande.xyz/assets/TejasHande_2yr_MERN.pdf" target="_blank">
+      <img src="https://img.shields.io/badge/Resume-2563EB?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
+    </a>
+    <a href="https://linkedin.com/in/tejashande" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://twitter.com/tejashande25" target="_blank">
+      <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
+    </a>
+    <a href="mailto:tejasamolhande@gmail.com">
+      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://razorpay.me/@windspeed" target="_blank">
+      <img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee" />
+    </a>
+  </p>
+
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=tejhande&label=PROFILE%20VIEWS&color=2563EB&style=for-the-badge" alt="Profile Views" />
+  </p>
+</div>
+
+---
+
+### 🚀 About Me
+
+- 🔭 **Currently building:** [CBG — QuantumJet](https://cbg.quantumjet.co.in/) — a next-gen web platform engineered for speed and scale
+- 🌱 **Currently learning:** AI Agents, Distributed Systems & High-Scale SaaS Architecture
+- 👯 **Open to collaborate on:** [9-Images](https://9images.vercel.app/) — an all-in-one online image editing platform
+- 💬 **Ask me about:** JavaScript, Python, the MERN stack, Product Development & SaaS
+- 📫 **Reach me:** [tejasamolhande@gmail.com](mailto:tejasamolhande@gmail.com)
+
+---
+
+### ✨ Featured Projects & Repositories
+
+| Project | Description | Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **CBG — QuantumJet** | Next-gen web platform engineered for speed and scale | `Full-Stack` `SaaS` | [cbg.quantumjet.co.in](https://cbg.quantumjet.co.in/) |
+| **9-Images** | All-in-one online image editing platform | `Web` `Image Processing` | [9images.vercel.app](https://9images.vercel.app/) |
+| **MarsStrong** | Modern landing page (open for collaboration) | `HTML` `CSS` `JS` `Bootstrap` | [marsstrong.xyz](https://marsstrong.xyz/) |
+| **CodeEditor** | Online HTML, CSS, and JavaScript live code editor | `HTML` `CSS` `JavaScript` | [github.com/tejhande](https://github.com/tejhande?tab=repositories) |
+| **Portfolio** | Personal showcase of projects, skills & experience | `HTML` `Web` | [tejashande.xyz](https://tejashande.xyz/) |
+
+---
+
+### 🛠️ Tech Stack
+
+**Frontend**
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tejhande&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=tejhande" alt="GitHub Trophies">
-  </a>
+**Backend & Databases**
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
 
-### 🔭 I'm currently working on - [9-Images Your All-in-One Image Editing Platform](https://9images.vercel.app/)
+**Languages & Data / ML**
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn" />
+</p>
 
-### 🌱 I'm currently learning - **Full Stack Java Development**
+**Tools & Automation**
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier" />
+</p>
 
-### 👯 I'm looking to collaborate on - [Landing Page](https://marsstrong.vercel.app/)
+---
 
-### 🤝 I'm looking for help with - [Landing Page](https://marsstrong.vercel.app/)
+### 🌐 Connect & Coding Profiles
 
-### 👨‍💻 All of my projects are available at - [Portfolio Website](https://tejashande.xyz/)
-
-### 💬 Ask me about - **HTML, CSS, JavaScript, and Python**
-
-### 📫 How to reach me - **tejasamolhande@gmail.com**
-
-### 📄 Know about my experiences - [Resume](https://tejashande.xyz/assets/TejasHande_2yr_MERN.pdf)
-
-### Connect with me
-<p align="left">
-  <a href="https://twitter.com/tejashande25" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40">
-  </a>
+<p>
   <a href="https://linkedin.com/in/tejashande" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain /github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://kaggle.com/kjdsnvkjnk" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="Kaggle" height="30" width="40">
+  <a href="https://twitter.com/tejashande25" target="_blank">
+    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
   </a>
   <a href="https://instagram.com/tejas25___" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://kaggle.com/kjdsnvkjnk" target="_blank">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
   </a>
   <a href="https://www.codechef.com/users/tejhande" target="_blank">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="CodeChef" height="30" width="40">
+    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
   </a>
   <a href="https://www.hackerrank.com/tejasamolhande" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="HackerRank" height="30" width="40">
+    <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" />
   </a>
 </p>
 
-### Languages and Tools
-<p align="left">
-  <a href="https://getbootstrap.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="Bootstrap" width="40" height="40">
-  </a>
-  <a href="https://www.cprogramming.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40">
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40">
-  </a>
-  <a href="https://www.djangoproject.com/" target="_blank">
-    <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="Django" width="40" height="40">
-  </a>
-  <a href="https://flask.palletsprojects.com/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="Flask" width="40" height="40">
-  </a>
-  <a href="https://git-scm.com/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40">
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40">
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40">
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="40" height="40">
-  </a>
-  <a href="https://www.mysql.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40">
-  </a>
-  <a href="https://nodejs.org" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="40" height="40">
-  </a>
-  <a href="https://pandas.pydata.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40">
-</a>
-<a href="https://www.python.org" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40">
-</a>
-<a href="https://reactjs.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40">
-</a>
-<a href="https://scikit-learn.org/" target="_blank">
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit Learn" width="40" height="40">
-</a>
-<a href="https://seaborn.pydata.org/" target="_blank">
-<img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="Seaborn" width="40" height="40">
-</a>
-<a href="https://vuejs.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="Vue.js" width="40" height="40">
-</a>
-<a href="https://zapier.com" target="_blank">
-<img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="Zapier" width="40" height="40">
-</a>
-</p>
-GitHub Stats
-<p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tejhande&show_icons=true&locale=en&layout=compact" alt="Top Languages">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=tejhande&show_icons=true&locale=en" alt="GitHub Stats">
-</p>
-<p>
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tejhande&" alt="GitHub Streak">
-</p>
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=tejhande&show_icons=true&theme=tokyonight&hide_border=true&locale=en" alt="GitHub Stats" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=tejhande&show_icons=true&theme=tokyonight&hide_border=true&layout=compact&locale=en" alt="Top Languages" height="170" />
+  <br /><br />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tejhande&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <br /><br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tejhande&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
+</div>
